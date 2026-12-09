@@ -62,7 +62,7 @@ bun run check
 คำสั่ง:
 
 ``` bash
-curl.exe -i http://localhost:3000/api/v1/week7/demo/resources
+curl -i http://localhost:3000/api/v1/week7/demo/resources
 ```
 
 ผลที่ได้:
@@ -81,7 +81,7 @@ Content-Type: application/json;charset=utf-8
 คำสั่ง:
 
 ``` bash
-curl.exe -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/resources
+curl -i -H 'Cookie: demo_session=week7-test-buyer' /http://localhost:3000/api/v1/week7/demo/resources
 ```
 
 ผลที่ได้:
@@ -100,7 +100,8 @@ Content-Type: application/json;charset=utf-8
 คำสั่ง:
 
 ``` bash
-curl.exe -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/admin/audit
+curl -i -H 'Cookie: demo_session=week7-test-buyer' /http://localhost:3000/api/v1/week7/demo/admin/audit
+
 ```
 
 ผลที่ได้:
@@ -119,7 +120,8 @@ Content-Type: application/json;charset=utf-8
 คำสั่ง:
 
 ``` bash
-curl.exe -i -H "Cookie: demo_session=week7-test-admin" http://localhost:3000/api/v1/week7/demo/admin/audit
+curl -i -H 'Cookie: demo_session=week7-test-admin' /http://localhost:3000/api/v1/week7/demo/admin/audit
+
 ```
 
 ผลที่ได้:
