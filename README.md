@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Microservices and Web Development starter
 
 This repository is a student starting point for two courses. Each course has an independent package and Bun lockfile; shared development guidance is in [docs/index.md](docs/index.md). Weekly lessons and assignment instructions are provided separately by the instructor.
@@ -51,3 +52,7 @@ Open the development URL printed by Vite. The page uses sample data; it does not
 Open the repository root so the agent can read [AGENTS.md](AGENTS.md). Give it a concrete task and a course scope. For another agent or session, use [handoff](docs/handoff.md) and the short [agent prompts](docs/agent-prompts.md). Read the relevant [skill workflow](docs/ai-skills.md) for framework work.
 
 Change only the assigned course package. Keep shared development documents and API handoffs in English. Follow [testing](docs/testing.md), and report checks that could not run.
+=======
+# IP-MD-26
+งานโปรเจ้คเรียนรู้
+>>>>>>> origin/main
