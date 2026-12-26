@@ -1,4 +1,4 @@
-# Week 8 — Order Rules & Test Cases (`week8-order-rules.md`)
+# Week 8 — Order Rules & Test Cases
 
 
 ## ขอบเขตและข้อกำหนดหลัก
