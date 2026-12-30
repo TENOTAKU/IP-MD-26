@@ -1,7 +1,7 @@
 # Week 8 Checkpoint Record
 
 - ชื่อผู้เรียน: เท็น 23
-- Branch: `main` 
+- Branch: `week8-web` 
 - สภาพแวดล้อม: Windows / Git Bash / Bun / SvelteKit / Playwright (Chromium)
 - วันที่ตรวจ: 30 ธันวาคม 2026
 
