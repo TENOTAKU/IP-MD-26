@@ -1,11 +1,10 @@
-
 <script lang="ts">
+  /* global document, fetch */
   type CatalogItem = {
     id: string;
     name: string;
     unitPriceSatang: number;
   };
-
   const catalogUrl = "/week5/catalog.json";
 
   async function loadCatalog(): Promise<void> {

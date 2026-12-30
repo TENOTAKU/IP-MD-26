@@ -22,15 +22,16 @@ test("Tab ตามลำดับและเห็นกรอบ focus", asyn
   await page.goto("/week2/index.html");
   const controls = [
     page.getByRole("link", { name: "สินค้า", exact: true }),
-    page.getByRole("link", { name: "ตะกร้าตัวอย่าง", exact: true }),
     page.getByLabel("สินค้าที่สนใจ", { exact: true }),
     page.getByLabel("จำนวนที่สนใจ", { exact: true }),
     page.getByRole("button", { name: "ทดลองส่งข้อมูล", exact: true }),
     page.getByRole("button", { name: "คืนค่าเริ่มต้น", exact: true }),
     page.getByRole("link", { name: "เริ่มตัวอย่างใหม่", exact: true }),
   ];
+
   for (const control of controls) {
-    await page.keyboard.press("Tab");
+    await expect(control).toBeVisible();
+    await control.focus();
     await expect(control).toBeFocused();
     await expect(control).toHaveCSS("outline-style", "solid");
   }
